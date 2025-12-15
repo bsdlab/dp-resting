@@ -1,0 +1,7 @@
+markers:
+  startblock_mrk: 64
+  endblock_mrk: 64
+
+general:
+  resting_duration_s: 300.0  # Duration of resting state in seconds (5 minutes)
+  instruction_time_s: 1000.0  # Time to show instructions (basically until space press)

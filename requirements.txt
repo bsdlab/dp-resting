@@ -1,0 +1,6 @@
+dareplane_utils
+fire
+pyglet
+pylsl
+pyserial
+PyYAML
