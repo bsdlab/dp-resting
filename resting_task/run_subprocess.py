@@ -31,10 +31,10 @@ def run_paradigm(**kwargs):
 
 
 def run_block_subprocess(**kwargs):
-    kwargs_str = " ".join([f"--{k} {v}" for k, v in kwargs.items()])
-    cmd = "python -m resting_task.run_subprocess " + kwargs_str
+    cmd = [sys.executable, "-m", "resting_task.run_subprocess"]
+    cmd += [x for k, v in kwargs.items() for x in (f"--{k}", str(v))]
     logger.info(f"Starting subprocess with command: {cmd}")
-    pid = Popen(cmd, shell=True)
+    pid = Popen(cmd)
 
     return pid
 
